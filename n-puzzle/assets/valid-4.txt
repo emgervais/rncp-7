@@ -1,0 +1,6 @@
+# Puzzles can be aligned, or NOT. whatever. accept both.
+4
+1  2  3  0
+12 13 14 4
+11   15 6 5
+10 9  8  7

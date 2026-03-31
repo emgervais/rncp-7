@@ -1,0 +1,8 @@
+node_modules
+.env
+*.mp4
+*.png
+*.avi
+*.webm
+src/server/movies/*
+.git
