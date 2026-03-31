@@ -1,0 +1,1 @@
+path traversal is a recurrent webserv issue where the url is not sanitize and is taken literally from the front end. This allow to go at the root and access a file called psswd that contains all the id of the webserv user. This is the holy grail of vulanribility as it gives you all powers on the webserv

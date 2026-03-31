@@ -1,0 +1,2 @@
+the nsa image get the src from the url : you can simply encode a url as a base 64 and when a user clicks it it redirect them to a malicious website : http://localhost:8080/index.php?page=media&src=data:text/html;base64,PHNjcmlwdD5hbGVydCgndG90bycpPC9zY3JpcHQ+
+thisis not a direct xss but someone could use your legit website to redirect user to a malicious website.

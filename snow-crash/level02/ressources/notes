@@ -1,0 +1,7 @@
+scp -P 4343 level02@localhost:~/level02.pcap .
+chmod 644 level02.pcap
+cloudshark: analysis tools -> follow stream
+ft_wandr...NDRel.L0L
+hex dumb
+7f = del
+ft_waNDReL0L

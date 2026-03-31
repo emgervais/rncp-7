@@ -1,0 +1,27 @@
+aim:
+analyze the level0 binary and figure
+ out how to bypass it to access the flag stored in /home/user/level1/.pass
+./level0
+*breakpoint at the main function and run:
+b main
+r
+
+*the program calls atoi early in main, suggesting it converts an argument to an integer:
+0x8048ed4 <main+20>:	call   0x8049710 <atoi>
+0x8048ed9 <main+25>:	cmp    eax,0x1a7
+
+*it compares the result of atoi(argv[1]) to 0x1a7, which is 423 in decimal.
+*set eax maually
+p $eax=0x1a7
+
+*test binary
+
+./level0 423
+
+*when 423 is passed, the program launches a shell using execv/bin/sh ...
+
+*getflag
+cat /home/user/level1/.pass
+
+
+

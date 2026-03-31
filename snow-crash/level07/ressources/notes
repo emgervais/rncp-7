@@ -1,0 +1,7 @@
+nm -u level07
+
+strings level07
+
+LOGNAME=$\(getflag\)
+
+./level07

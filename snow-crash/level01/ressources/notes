@@ -1,0 +1,10 @@
+same issue as in path traversal in darkly
+all password are in /etc/passwd
+cat /etc/passwd
+flag01:42hDRfypTqqnw:3001:3001::/home/flag/flag01:/bin/bash
+after running john-the-ripper
+abcdefg
+build: docker build -t john-the-ripper .
+run: docker run --rm -it john-the-ripper
+
+

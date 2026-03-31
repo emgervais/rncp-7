@@ -1,0 +1,2 @@
+xss is a very common issue this one is the simpliest one where you can write html in a comment.
+to fix it simply escape html character from backend or frontend

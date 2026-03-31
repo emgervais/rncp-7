@@ -1,0 +1,10 @@
+find / -user flag00 2>/dev/null
+/usr/sbin/john is the only file without permission denied
+cat /usr/sbin/john
+get the flag
+encoded dcode
+
+https://www.dcode.fr/caesar-cipher
+
+cesar inrecommended search bar
+nottoohardhere

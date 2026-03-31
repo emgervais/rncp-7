@@ -1,0 +1,4 @@
+robots.txt is a common file to hide url from search engines.
+in this file there is to route .hidden and /whatever/
+in whatever there is root and / hashmd5
+by decrypting it we get qwerty123@ which is the bassword for the admin panel

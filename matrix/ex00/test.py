@@ -1,0 +1,18 @@
+from vector import Vector
+
+print("--------test for Vector size---------")
+print("initial vector: [1, 2, 3]")
+print(Vector([1, 2, 3]).size())
+print("--------test for Vector to matrix---------")
+print("initial vector: [1, 2, 3, 4] and [1, 2, 3]")
+print(Vector([1, 2, 3, 4]).to_matrix())
+print(Vector([1, 2, 3]).to_matrix())
+print("--------test for Vector add---------")
+print("initial vector: [1, 2] and [3, 4]")
+print(Vector([1, 2]) + Vector([3, 4]))
+print("--------test for Vector subtract---------")
+print("initial vector: [1, 2] and [3, 4]")
+print(Vector([1, 2]) - Vector([3, 4]))
+print("--------test for Vector scale---------")
+print("initial vector: [1, 2] and scale: 3")
+print(Vector([1, 2]) * 3)

